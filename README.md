@@ -49,6 +49,12 @@ Sistema híbrido quantum-clássico desenhado para explorar o espaço de *pre-ima
 - **Status:** Validação de Pre-images / Benchmark no IBM Torino 🔐
 - **Tecnologias:** Python, Qiskit, IBM Quantum Runtime, Cryptanalysis
 
+### 4. [brain-ia-bridge: EEG → HyperBitnet → TRIBE](./brain-ia-bridge/)
+Bridge de integração entre EEG (Crown/Neurosity), HyperBitnet e TRIBE para experimentos de biofeedback e decodificação de intenção em tempo real. Pipeline neuroadaptativo que processa features de EEG (focus/calm/gamma) com thresholds adaptativos calibrados por baseline.
+- **Status:** MVP funcional com mock stream — integração real com Neurosity pendente 🧠
+- **Documentos:** [Quickstart](./brain-ia-bridge/README.md)
+- **Tecnologias:** Python, Neurosity Crown SDK (stub), HyperBitnet, TRIBE
+
 ---
 
 <div align="center">
