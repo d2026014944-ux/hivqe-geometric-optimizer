@@ -49,6 +49,13 @@ Sistema híbrido quantum-clássico desenhado para explorar o espaço de *pre-ima
 - **Status:** Validação de Pre-images / Benchmark no IBM Torino 🔐
 - **Tecnologias:** Python, Qiskit, IBM Quantum Runtime, Cryptanalysis
 
+### 4. [HIVQE Geometric Optimizer](./hivqe-geometric-optimizer/)
+Otimização geométrica de circuitos quânticos variacionais (VQE) por meio de técnicas híbridas clássico-quânticas. O projeto explora como princípios geométricos e de simetria podem reduzir a profundidade de circuitos e acelerar a convergência do VQE em hardware quântico real.
+- **Status:** Estruturação Inicial / Desenvolvimento 🔬
+- **Documentos:**
+  - 📄 **[README do Projeto](./hivqe-geometric-optimizer/README.md)**
+- **Tecnologias:** Python, Qiskit, NVIDIA CUDA-Q, SciPy, NumPy
+
 ---
 
 <div align="center">
