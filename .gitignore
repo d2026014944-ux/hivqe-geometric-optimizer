@@ -1,0 +1,121 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+wheels/
+*.egg-link
+.installed.cfg
+lib/
+lib64/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.env
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# Distribution / packaging
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Testing
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+htmlcov/
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# Type checking
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+
+# IDE / editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V7
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Quantum computing / scientific computing artifacts
+*.qpy
+*.json.bak
+qiskit_ibm_token.json
+ibm_quantum_token.txt
+
+# Data files (large datasets - use Git LFS for these)
+data/raw/
+data/external/
+*.h5
+*.hdf5
+*.npz
+*.npy
+*.pkl
+*.pickle
+*.mat
+
+# Model checkpoints
+checkpoints/
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+
+# Logs
+logs/
+*.log
+*.out
+
+# Temp / scratch
+tmp/
+temp/
+scratch/
+*.tmp
+*.bak
+
+# Secrets / credentials
+.env.local
+.env.*.local
+secrets.json
+credentials.json
+*.pem
+*.key
+
+# Documentation build
+docs/_build/
+site/

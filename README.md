@@ -44,7 +44,12 @@ Pesquisa focada na fronteira da visão computacional e neurociência. O projeto 
 - **Status:** Estruturação Inicial / Levantamento de Datasets (NSD) 🧠
 - **Tecnologias:** Python, PyTorch, NiLearn, API Diffusers (HuggingFace), Scikit-learn
 
-### 3. [Ouroboros - Criptoanálise Quântica (SHA-256)](./ouroboros-crypto-analysis/)
+### 3. [HIVQE Geometric Optimizer](./hivqe-geometric-optimizer/)
+Otimizador geométrico híbrido para Variational Quantum Eigensolvers (VQE) que utiliza parametrizações baseadas em médias metálicas e topologia quântica para mitigar *barren plateaus* e acelerar a convergência em simulações de sistemas fortemente correlacionados.
+- **Status:** Estruturação Inicial / Levantamento Bibliográfico 📐
+- **Tecnologias:** Python, Qiskit, CUDA-Q, SciPy, NumPy
+
+### 4. [Ouroboros - Criptoanálise Quântica (SHA-256)](./ouroboros-crypto-analysis/)
 Sistema híbrido quantum-clássico desenhado para explorar o espaço de *pre-images* em funções hash seguras (SHA-256). A abordagem utiliza circuitos quânticos customizados integrados a um motor de mutação clássico para reduzir exponencialmente o espaço de busca, com testes e mitigação de erros validados na QPU IBM Torino.
 - **Status:** Validação de Pre-images / Benchmark no IBM Torino 🔐
 - **Tecnologias:** Python, Qiskit, IBM Quantum Runtime, Cryptanalysis
